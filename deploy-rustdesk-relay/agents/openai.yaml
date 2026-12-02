@@ -1,0 +1,4 @@
+interface:
+  display_name: "RustDesk 自建中继部署"
+  short_description: "通过 SSH 在 Linux 云服务器部署 RustDesk 中继并验证服务和防火墙"
+  default_prompt: "使用 $deploy-rustdesk-relay 在我的 Linux 云服务器上部署 RustDesk，验证配置并返回客户端地址和公钥。"
